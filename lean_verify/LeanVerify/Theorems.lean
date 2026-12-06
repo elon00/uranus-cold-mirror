@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms uranus_cold_mirror_reentrancy_blocked
+#print axioms uranus_cold_mirror_underpaid_rejected
+#print axioms uranus_cold_mirror_zero_owner_rejected
+#print axioms uranus_cold_mirror_mint_preserves_cap
+#print axioms uranus_cold_mirror_mint_conserves_supply_diff
+end LeanVerify
